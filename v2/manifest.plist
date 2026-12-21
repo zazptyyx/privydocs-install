@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://zazptyyx.github.io/privydocs-install/v2/PrivyDocsV2.ipa?v=1029</string>
+					<string>https://zazptyyx.github.io/privydocs-install/v2/PrivyDocsV2.ipa?v=1030</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.zazptyyx.privydocs.v2</string>
 				<key>bundle-version</key>
-				<string>0.1.0</string>
+				<string>0.1.1</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
